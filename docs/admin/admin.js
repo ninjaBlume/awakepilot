@@ -103,7 +103,7 @@
     el('release-version').textContent = data.release?.version || '—';
     el('release-published').textContent = data.release?.publishedAt ? 'Yayın: '+dateTime.format(new Date(data.release.publishedAt)) : 'Yayın tarihi alınamadı.';
     el('release-link').hidden = !data.release;
-    if (data.release && /^\d+\.\d+\.\d+$/.test(data.release.version)) el('release-link').href = 'https://awakepilot.app/tr/releases.html#v'+data.release.version.replaceAll('.','-');
+    if (data.release && /^\d+\.\d+\.\d+$/.test(data.release.version)) el('release-link').href = 'https://awakepilot.app/tr/releases#v'+data.release.version.replaceAll('.','-');
   }
   function renderFeedback() {
     const active = document.activeElement, focusID = active?.id, selection = typeof active?.selectionStart === 'number' ? [active.selectionStart,active.selectionEnd] : null;
