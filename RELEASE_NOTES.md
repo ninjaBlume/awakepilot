@@ -1,9 +1,9 @@
-# Awakepilot 0.17.0
+# Awakepilot 0.18.0
 
-Protect an existing process or a browser download from the dashboard until the observed work ends. Protections are independent, bounded by a chosen duration, and never terminate the watched work.
+Awakepilot Pro is available with a one-time license for two personal Macs.
 
-Application rules can optionally match only the frontmost selected app. A default-off preference allows sleep while the screen is locked, preserving the session's original deadline.
+Activate Pro online and use it on up to two personal Macs. A new commercial license works offline for up to seven days after renewal.
 
-Automatic-policy changes preserve the session's safety budget. Drive Alive refuses foreign binary files, symbolic links and hard links when refreshing its marker. Existing battery warnings, thermal safeguards and direct-edition capabilities are preserved.
+Get your license after checkout, save a backup file, or recover it with a one-use code sent to your purchase email.
 
-The power panel now shows battery warnings at 30% and 20%, thermal status and notification controls. Awakepilot does not control charging.
+Free manual sessions and existing valid offline licenses keep working.

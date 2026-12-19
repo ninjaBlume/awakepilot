@@ -1,31 +1,31 @@
 {
-  "tag_name": "v0.17.0",
-  "name": "Awakepilot 0.17.0",
-  "body": "# Awakepilot 0.17.0\n\nProtect an existing process or a browser download from the dashboard until the observed work ends. Protections are independent, bounded by a chosen duration, and never terminate the watched work.\n\nApplication rules can optionally match only the frontmost selected app. A default-off preference allows sleep while the screen is locked, preserving the session's original deadline.\n\nAutomatic-policy changes preserve the session's safety budget. Drive Alive refuses foreign binary files, symbolic links and hard links when refreshing its marker. Existing battery warnings, thermal safeguards and direct-edition capabilities are preserved.\n\nThe power panel now shows battery warnings at 30% and 20%, thermal status and notification controls. Awakepilot does not control charging.\n",
-  "published_at": "2026-11-27T13:47:31Z",
+  "tag_name": "v0.18.0",
+  "name": "Awakepilot 0.18.0",
+  "body": "# Awakepilot 0.18.0\n\nAwakepilot Pro is available with a one-time license for two personal Macs.\n\nActivate Pro online and use it on up to two personal Macs. A new commercial license works offline for up to seven days after renewal.\n\nGet your license after checkout, save a backup file, or recover it with a one-use code sent to your purchase email.\n\nFree manual sessions and existing valid offline licenses keep working.\n",
+  "published_at": "2026-12-19T17:42:50Z",
   "assets": [
     {
-      "name": "Awakepilot-0.17.0.zip",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.17.0.zip",
-      "digest": "sha256:cb523a2171b2e3fc5b2cc7c3e4c643acc3834b954e5ba521aba1a7533133dd92"
+      "name": "Awakepilot-0.18.0.zip",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.zip",
+      "digest": "sha256:fda83214248bf0ade961f208d0a29ff1d164688b129807e5193f4dc137d9a08e"
     },
     {
-      "name": "Awakepilot-0.17.0.zip.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.17.0.zip.sha256"
+      "name": "Awakepilot-0.18.0.zip.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.zip.sha256"
     },
     {
-      "name": "Awakepilot-0.17.0.dmg",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.17.0.dmg",
-      "digest": "sha256:1ff2610ba6bf8bd9933e053f48550df49c064c34b05555cb0a5b8690e543891c"
+      "name": "Awakepilot-0.18.0.dmg",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.dmg",
+      "digest": "sha256:07b959c05eeff5b2252e0ef8667dc37451034761dda900106193decdc768204f"
     },
     {
-      "name": "Awakepilot-0.17.0.dmg.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.17.0.dmg.sha256"
+      "name": "Awakepilot-0.18.0.dmg.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.dmg.sha256"
     },
     {
       "name": "Awakepilot.dmg",
       "browser_download_url": "https://awakepilot.app/download/Awakepilot.dmg",
-      "digest": "sha256:1ff2610ba6bf8bd9933e053f48550df49c064c34b05555cb0a5b8690e543891c"
+      "digest": "sha256:07b959c05eeff5b2252e0ef8667dc37451034761dda900106193decdc768204f"
     }
   ]
 }
