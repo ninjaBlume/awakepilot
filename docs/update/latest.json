@@ -1,31 +1,31 @@
 {
-  "tag_name": "v0.18.0",
-  "name": "Awakepilot 0.18.0",
-  "body": "# Awakepilot 0.18.0\n\nAwakepilot Pro is available with a one-time license for two personal Macs.\n\nActivate Pro online and use it on up to two personal Macs. A new commercial license works offline for up to seven days after renewal.\n\nGet your license after checkout, save a backup file, or recover it with a one-use code sent to your purchase email.\n\nFree manual sessions and existing valid offline licenses keep working.\n",
-  "published_at": "2026-12-19T17:42:50Z",
+  "tag_name": "v0.19.0",
+  "name": "Awakepilot 0.19.0",
+  "body": "# Awakepilot 0.19.0\n\n- Copy a file or folder and verify its contents before treating the delivery as complete. After an interruption, select the original source and destination again to resume safely; existing unrelated files are not overwritten.\n- Review a delivery receipt and a morning summary of work Awakepilot actually observed. Missing observations are labeled explicitly.\n- Preview automation rules, save a rule draft from a protected application, and check power, storage and permissions before leaving work overnight.\n- Follow a supported download with a verified copy in a two-step chain. Copy estimates show a range when enough measurements exist and say when the data is insufficient.\n- Deliver the same source to two destinations. Each destination keeps its own progress, receipt and verified result if the other fails.\n- View the status of approved Macs on the same network. Disconnected cards keep the last observation with a clear warning.\n- Ask another Mac to prepare a ZIP from a folder selected on that Mac. A separate one-use code and source approval are required; the ZIP stays on the preparing Mac. No general remote commands are added.\n\nPerformance Mode remains an off-by-default prototype; no speed improvement is promised. Manual sessions, the direct edition's existing tools and iPhone Remote remain available.\n",
+  "published_at": "2026-12-20T14:03:34Z",
   "assets": [
     {
-      "name": "Awakepilot-0.18.0.zip",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.zip",
-      "digest": "sha256:fda83214248bf0ade961f208d0a29ff1d164688b129807e5193f4dc137d9a08e"
+      "name": "Awakepilot-0.19.0.zip",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.zip",
+      "digest": "sha256:10bbfb9324bb29ac12fb2d80730df0abfb184a9f969ae44b05cc7cea81d2cd07"
     },
     {
-      "name": "Awakepilot-0.18.0.zip.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.zip.sha256"
+      "name": "Awakepilot-0.19.0.zip.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.zip.sha256"
     },
     {
-      "name": "Awakepilot-0.18.0.dmg",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.dmg",
-      "digest": "sha256:07b959c05eeff5b2252e0ef8667dc37451034761dda900106193decdc768204f"
+      "name": "Awakepilot-0.19.0.dmg",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.dmg",
+      "digest": "sha256:c63e850b5cbf8ecec097f9b5878a4cd8731ce4d4a7682156eaec357e4de17f71"
     },
     {
-      "name": "Awakepilot-0.18.0.dmg.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.18.0.dmg.sha256"
+      "name": "Awakepilot-0.19.0.dmg.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.dmg.sha256"
     },
     {
       "name": "Awakepilot.dmg",
       "browser_download_url": "https://awakepilot.app/download/Awakepilot.dmg",
-      "digest": "sha256:07b959c05eeff5b2252e0ef8667dc37451034761dda900106193decdc768204f"
+      "digest": "sha256:c63e850b5cbf8ecec097f9b5878a4cd8731ce4d4a7682156eaec357e4de17f71"
     }
   ]
 }
