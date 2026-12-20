@@ -253,6 +253,19 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 .pricing-hero h1{max-width:1000px;margin-inline:auto}
 .current-release-context{margin-bottom:28px;color:var(--ink-soft);font-size:15px;line-height:1.7}
 .legal-card .notarization-explainer{font-size:14px;color:var(--muted)}
+.feature-guide-teaser{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-block:32px;border-block:1px solid var(--line)}
+.feature-guide-teaser h2{font-size:clamp(24px,3vw,34px);margin:0 0 10px}
+.feature-guide-teaser p{max-width:720px;margin:0;color:var(--muted)}
+.feature-guide-teaser>.button{flex-shrink:0}
+.guide-item{border-top:1px solid var(--line);padding:16px 0;scroll-margin-top:100px}
+.guide-item summary{cursor:pointer;font-weight:650;line-height:1.5;padding:8px 0;min-height:44px}
+.guide-item summary:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:4px}
+.guide-route{font-size:14px;line-height:1.9;overflow-wrap:anywhere}
+.guide-route strong{color:var(--ink)}
+.guide-steps{padding-left:24px}
+.guide-steps>li{margin-bottom:18px}
+.feature-guide{scroll-margin-top:100px}
+@media(max-width:700px){.feature-guide-teaser{align-items:flex-start;flex-direction:column;gap:20px}.feature-guide-teaser>.button{white-space:normal}.guide-route{font-size:13px}}
 @media(max-width:1020px){.hero-access{margin-inline:auto}.command-flow{grid-template-columns:1fr}}
 @media(max-width:480px){.current-access,.command-example,.command-flow article{padding:20px}.hero-actions{margin-top:24px}.hero-visual{margin-bottom:120px}}
 .hero-actions .button:not(.button-ghost),.nav-actions .button,.price-copy .button{color:var(--ink)}
