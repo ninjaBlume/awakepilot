@@ -1,31 +1,31 @@
 {
-  "tag_name": "v0.19.0",
-  "name": "Awakepilot 0.19.0",
-  "body": "# Awakepilot 0.19.0\n\n- Copy a file or folder and verify its contents before treating the delivery as complete. After an interruption, select the original source and destination again to resume safely; existing unrelated files are not overwritten.\n- Review a delivery receipt and a morning summary of work Awakepilot actually observed. Missing observations are labeled explicitly.\n- Preview automation rules, save a rule draft from a protected application, and check power, storage and permissions before leaving work overnight.\n- Follow a supported download with a verified copy in a two-step chain. Copy estimates show a range when enough measurements exist and say when the data is insufficient.\n- Deliver the same source to two destinations. Each destination keeps its own progress, receipt and verified result if the other fails.\n- View the status of approved Macs on the same network. Disconnected cards keep the last observation with a clear warning.\n- Ask another Mac to prepare a ZIP from a folder selected on that Mac. A separate one-use code and source approval are required; the ZIP stays on the preparing Mac. No general remote commands are added.\n\nPerformance Mode remains an off-by-default prototype; no speed improvement is promised. Manual sessions, the direct edition's existing tools and iPhone Remote remain available.\n",
-  "published_at": "2026-12-20T14:03:34Z",
+  "tag_name": "v0.20.0",
+  "name": "Awakepilot 0.20.0",
+  "body": "# Awakepilot 0.20.0\n\n- The main Mac window now opens as a resizable Finder-style macOS window with a translucent sidebar, unified toolbar and live status bar, while menu-bar clicks keep the familiar quick panel and stay out of the Dock.\n- Sidebar sections organize controls cleanly into Home, Power and battery, Tasks and delivery, Automation, System and history, and Preferences, with live task badges and consistent toolbar actions on every tab.\n- Redesigned Home view combines a grounded status and control hero card, smoother 2x2 CPU, memory, download and upload area charts, and a grouped session settings card.\n- Online Pro licenses now enforce time-limited expiration boundaries accurately on the Mac alongside permanent licenses.\n",
+  "published_at": "2026-12-25T19:03:45Z",
   "assets": [
     {
-      "name": "Awakepilot-0.19.0.zip",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.zip",
-      "digest": "sha256:10bbfb9324bb29ac12fb2d80730df0abfb184a9f969ae44b05cc7cea81d2cd07"
+      "name": "Awakepilot-0.20.0.zip",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.zip",
+      "digest": "sha256:ebc0a84a9cc987967c13a2643668a45dff0364004f00aa20456702c7e36c9a5c"
     },
     {
-      "name": "Awakepilot-0.19.0.zip.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.zip.sha256"
+      "name": "Awakepilot-0.20.0.zip.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.zip.sha256"
     },
     {
-      "name": "Awakepilot-0.19.0.dmg",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.dmg",
-      "digest": "sha256:c63e850b5cbf8ecec097f9b5878a4cd8731ce4d4a7682156eaec357e4de17f71"
+      "name": "Awakepilot-0.20.0.dmg",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.dmg",
+      "digest": "sha256:ad963dbf1f5b40e36274ffe79633da44cb9887ec3569d89fadd7da165247bf25"
     },
     {
-      "name": "Awakepilot-0.19.0.dmg.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.19.0.dmg.sha256"
+      "name": "Awakepilot-0.20.0.dmg.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.dmg.sha256"
     },
     {
       "name": "Awakepilot.dmg",
       "browser_download_url": "https://awakepilot.app/download/Awakepilot.dmg",
-      "digest": "sha256:c63e850b5cbf8ecec097f9b5878a4cd8731ce4d4a7682156eaec357e4de17f71"
+      "digest": "sha256:ad963dbf1f5b40e36274ffe79633da44cb9887ec3569d89fadd7da165247bf25"
     }
   ]
 }

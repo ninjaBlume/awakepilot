@@ -1,11 +1,6 @@
-# Awakepilot 0.19.0
+# Awakepilot 0.20.0
 
-- Copy a file or folder and verify its contents before treating the delivery as complete. After an interruption, select the original source and destination again to resume safely; existing unrelated files are not overwritten.
-- Review a delivery receipt and a morning summary of work Awakepilot actually observed. Missing observations are labeled explicitly.
-- Preview automation rules, save a rule draft from a protected application, and check power, storage and permissions before leaving work overnight.
-- Follow a supported download with a verified copy in a two-step chain. Copy estimates show a range when enough measurements exist and say when the data is insufficient.
-- Deliver the same source to two destinations. Each destination keeps its own progress, receipt and verified result if the other fails.
-- View the status of approved Macs on the same network. Disconnected cards keep the last observation with a clear warning.
-- Ask another Mac to prepare a ZIP from a folder selected on that Mac. A separate one-use code and source approval are required; the ZIP stays on the preparing Mac. No general remote commands are added.
-
-Performance Mode remains an off-by-default prototype; no speed improvement is promised. Manual sessions, the direct edition's existing tools and iPhone Remote remain available.
+- The main Mac window now opens as a resizable Finder-style macOS window with a translucent sidebar, unified toolbar and live status bar, while menu-bar clicks keep the familiar quick panel and stay out of the Dock.
+- Sidebar sections organize controls cleanly into Home, Power and battery, Tasks and delivery, Automation, System and history, and Preferences, with live task badges and consistent toolbar actions on every tab.
+- Redesigned Home view combines a grounded status and control hero card, smoother 2x2 CPU, memory, download and upload area charts, and a grouped session settings card.
+- Online Pro licenses now enforce time-limited expiration boundaries accurately on the Mac alongside permanent licenses.
