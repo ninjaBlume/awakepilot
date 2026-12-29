@@ -1,31 +1,31 @@
 {
-  "tag_name": "v0.20.0",
-  "name": "Awakepilot 0.20.0",
-  "body": "# Awakepilot 0.20.0\n\n- The main Mac window now opens as a resizable Finder-style macOS window with a translucent sidebar, unified toolbar and live status bar, while menu-bar clicks keep the familiar quick panel and stay out of the Dock.\n- Sidebar sections organize controls cleanly into Home, Power and battery, Tasks and delivery, Automation, System and history, and Preferences, with live task badges and consistent toolbar actions on every tab.\n- Redesigned Home view combines a grounded status and control hero card, smoother 2x2 CPU, memory, download and upload area charts, and a grouped session settings card.\n- Online Pro licenses now enforce time-limited expiration boundaries accurately on the Mac alongside permanent licenses.\n",
-  "published_at": "2026-12-25T19:03:45Z",
+  "tag_name": "v0.21.0",
+  "name": "Awakepilot 0.21.0",
+  "body": "# Awakepilot 0.21.0\n\n- Introduces the redesigned Module Studio with 61 everyday and Pro Mac tools organized into clear categories (23 core tools free forever, 38 Pro tools unlocked during the 14-day trial and with Awakepilot Pro), including Dynamic Notch, Clipboard History, File Shelf, Window Snapping, Live ⌘Tab App Switcher, Screen Capture & Annotation, OCR, Color Picker, Mic Mute, Audio Switcher, Focus Timer, World Clock, and System Maintenance.\n- Adds smart Autopilot automations: event-driven Calendar meeting wake & one-click join, Apple Shortcuts triggers, Desk ↔ Cafe context switching, and Silent Sleep-Blocker Guard that alerts when another app quietly blocks Mac sleep.\n- Upgrades Awakepilot Remote iPhone integration with instant meeting countdowns, one-tap meeting prep, live quick controls, and clipboard/session sync over your local network.\n- Refines the entire macOS interface across Home, Power & Battery, Automation, Tasks & Delivery, System & History, General Settings, Menu Bar Quick Panel, and transparent 14-day trial indicators with zero background CPU waste.\n",
+  "published_at": "2026-12-29T21:07:41Z",
   "assets": [
     {
-      "name": "Awakepilot-0.20.0.zip",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.zip",
-      "digest": "sha256:ebc0a84a9cc987967c13a2643668a45dff0364004f00aa20456702c7e36c9a5c"
+      "name": "Awakepilot-0.21.0.zip",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.21.0.zip",
+      "digest": "sha256:ed2c68efde1931b4b88f5e012187f1c38859032b443d0d949f283962436365f8"
     },
     {
-      "name": "Awakepilot-0.20.0.zip.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.zip.sha256"
+      "name": "Awakepilot-0.21.0.zip.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.21.0.zip.sha256"
     },
     {
-      "name": "Awakepilot-0.20.0.dmg",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.dmg",
-      "digest": "sha256:ad963dbf1f5b40e36274ffe79633da44cb9887ec3569d89fadd7da165247bf25"
+      "name": "Awakepilot-0.21.0.dmg",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.21.0.dmg",
+      "digest": "sha256:64dd0bab42d108672a70e95002427b8f928e15b1bb4a77dc6ad3676df7994559"
     },
     {
-      "name": "Awakepilot-0.20.0.dmg.sha256",
-      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.20.0.dmg.sha256"
+      "name": "Awakepilot-0.21.0.dmg.sha256",
+      "browser_download_url": "https://awakepilot.app/download/Awakepilot-0.21.0.dmg.sha256"
     },
     {
       "name": "Awakepilot.dmg",
       "browser_download_url": "https://awakepilot.app/download/Awakepilot.dmg",
-      "digest": "sha256:ad963dbf1f5b40e36274ffe79633da44cb9887ec3569d89fadd7da165247bf25"
+      "digest": "sha256:64dd0bab42d108672a70e95002427b8f928e15b1bb4a77dc6ad3676df7994559"
     }
   ]
 }
