@@ -348,3 +348,23 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
   .value-pricing-hero h1 { font-size: clamp(33px,9vw,44px); }
   .value-pricing-hero > p { font-size: 17px; }
 }
+
+/* Module Studio showcase and clean pricing button hierarchy, matching the shared visual theme. */
+.studio-section { overflow: hidden; background: #f2f4f9; }
+.studio-tiers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 44px; }
+.studio-tier { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 28px; box-shadow: 0 10px 34px rgba(25,32,56,.045); }
+.studio-tier-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.studio-tier h3 { margin: 0; font-size: 21px; letter-spacing: -.02em; }
+.studio-tier > p { margin: 0 0 18px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.tier-pill { display: inline-flex; align-items: center; border-radius: 999px; padding: 4px 11px; font-size: 11px; font-weight: 780; letter-spacing: .04em; text-transform: uppercase; }
+.tier-pill.free { background: #e8f9f0; color: var(--green-text); }
+.tier-pill.pro { background: #f0ebff; color: #5b34c7; }
+.studio-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.studio-chips span { border: 1px solid #e5e8f1; border-radius: 999px; background: var(--surface-soft); padding: 6px 12px; color: var(--ink-soft); font-size: 12px; font-weight: 620; }
+.studio-chips .chip-more { border-style: dashed; background: transparent; color: var(--muted); }
+.price-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.price-actions .button-ghost { color: var(--ink); }
+@media (max-width: 820px) {
+  .studio-tiers { grid-template-columns: 1fr; margin-top: 32px; }
+  .studio-tier { padding: 22px; }
+}
