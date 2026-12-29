@@ -10,7 +10,7 @@
   const show = (message, error = false) => { status.textContent = message; status.classList.toggle('form-error',error); };
   window.awakepilotSecurityReady = () => {
     widget = window.turnstile.render('#security-check', {
-      sitekey: form.dataset.sitekey, action:'feedback',size:'compact',
+      sitekey: form.dataset.sitekey, action:'feedback',size:'flexible',
       language: document.documentElement.lang === 'az' ? 'en' : document.documentElement.lang.toLowerCase(),
       callback: value => {token=value;},
       'expired-callback': () => {token='';},
